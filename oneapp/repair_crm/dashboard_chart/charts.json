@@ -1,0 +1,44 @@
+[
+  {
+    "doctype": "Dashboard Chart",
+    "name": "OneApp - Active Service Requests",
+    "chart_name": "OneApp - Active Service Requests",
+    "document_type": "Service Request",
+    "chart_type": "Count",
+    "type": "Bar",
+    "based_on": "creation",
+    "group_by_type": "Count",
+    "is_public": 0,
+    "filters_json": "{\"status\": [\"not in\", [\"Delivered\", \"Cancelled\", \"BER\", \"Without Repair Returned\"]]}",
+    "timespan": "Last Week",
+    "time_interval": "Daily"
+  },
+  {
+    "doctype": "Dashboard Chart",
+    "name": "OneApp - Pending Approvals",
+    "chart_name": "OneApp - Pending Approvals",
+    "document_type": "Service Request",
+    "chart_type": "Count",
+    "type": "Bar",
+    "based_on": "creation",
+    "group_by_type": "Count",
+    "is_public": 0,
+    "filters_json": "{\"status\": [\"in\", [\"Estimation Shared\", \"Re-estimate\"]]}",
+    "timespan": "Last Week",
+    "time_interval": "Daily"
+  },
+  {
+    "doctype": "Dashboard Chart",
+    "name": "OneApp - SLA Breaches",
+    "chart_name": "OneApp - SLA Breaches",
+    "document_type": "Service Request",
+    "chart_type": "Count",
+    "type": "Bar",
+    "based_on": "creation",
+    "group_by_type": "Count",
+    "is_public": 0,
+    "filters_json": "{}",
+    "timespan": "Last Week",
+    "time_interval": "Daily"
+  }
+]

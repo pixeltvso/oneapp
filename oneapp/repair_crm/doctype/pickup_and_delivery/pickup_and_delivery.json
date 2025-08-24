@@ -1,0 +1,50 @@
+{
+  "doctype": "DocType",
+  "name": "Pickup and Delivery",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 0,
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "service_request",
+      "label": "Service Request",
+      "fieldtype": "Link",
+      "options": "Service Request",
+      "reqd": 1
+    },
+    {
+      "fieldname": "pickup_required",
+      "label": "Pickup Required",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "pickup_date",
+      "label": "Pickup Date",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "pickup_agent",
+      "label": "Pickup Agent",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "delivery_date",
+      "label": "Delivery Date",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "delivery_agent",
+      "label": "Delivery Agent",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "pod_attachment",
+      "label": "Proof of Delivery (Attachment)",
+      "fieldtype": "Attach"
+    }
+  ]
+}

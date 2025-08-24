@@ -1,0 +1,20 @@
+[
+  {
+    "doctype": "Reason Codes",
+    "code": "DELAY_PARTS",
+    "description": "Parts not available",
+    "category": "Parts"
+  },
+  {
+    "doctype": "Reason Codes",
+    "code": "CUSTOMER_NOT_AVAILABLE",
+    "description": "Customer not available at address/time",
+    "category": "Customer"
+  },
+  {
+    "doctype": "Reason Codes",
+    "code": "LOGISTICS_DELAY",
+    "description": "Courier/vehicle delay",
+    "category": "Logistics"
+  }
+]

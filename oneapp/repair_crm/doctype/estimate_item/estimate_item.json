@@ -1,0 +1,33 @@
+{
+  "doctype": "DocType",
+  "name": "Estimate Item",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 1,
+  "autoname": "format:{name}-{####}",
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "part",
+      "label": "Part",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "qty",
+      "label": "Qty",
+      "fieldtype": "Float",
+      "default": 1
+    },
+    {
+      "fieldname": "rate",
+      "label": "Rate",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency"
+    }
+  ]
+}

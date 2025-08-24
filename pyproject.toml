@@ -1,0 +1,21 @@
+
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "oneapp"
+version = "0.1.0"
+description = "OneAssist-style Repair CRM on Frappe/ERPNext"
+authors = [{name = "Pixel Solutions", email = "noreply@example.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = ["Framework :: Frappe"]
+dependencies = []
+
+[tool.frappe.app]
+name = "oneapp"
+title = "OneApp"
+publisher = "Pixel Solutions"
+email = "noreply@example.com"
+license = "MIT"

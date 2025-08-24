@@ -1,0 +1,8 @@
+[
+  {
+    "doctype": "SLA Policy",
+    "name": "Standard SLA",
+    "first_visit_sla_hours": 48,
+    "repair_completion_sla_hours": 120
+  }
+]

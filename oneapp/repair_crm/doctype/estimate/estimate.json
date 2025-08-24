@@ -1,0 +1,58 @@
+{
+  "doctype": "DocType",
+  "name": "Estimate",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 0,
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "service_request",
+      "label": "Service Request",
+      "fieldtype": "Link",
+      "options": "Service Request",
+      "reqd": 1
+    },
+    {
+      "fieldname": "parts",
+      "label": "Parts",
+      "fieldtype": "Table",
+      "options": "Estimate Item"
+    },
+    {
+      "fieldname": "labor_charges",
+      "label": "Labor Charges",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "taxes_note",
+      "label": "Taxes Note",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "total",
+      "label": "Total",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "shared_with_customer_on",
+      "label": "Shared With Customer On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "share_channel",
+      "label": "Share Channel",
+      "fieldtype": "Select",
+      "options": "Email\nSMS\nWhatsApp\nPortal"
+    },
+    {
+      "fieldname": "customer_response",
+      "label": "Customer Response",
+      "fieldtype": "Select",
+      "options": "Approved\nRe-estimate\nRejected\nPending",
+      "default": "Pending"
+    }
+  ]
+}

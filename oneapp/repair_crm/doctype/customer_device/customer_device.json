@@ -1,0 +1,49 @@
+{
+  "doctype": "DocType",
+  "name": "Customer Device",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 0,
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "brand",
+      "label": "Brand",
+      "fieldtype": "Link",
+      "options": "Brand"
+    },
+    {
+      "fieldname": "model",
+      "label": "Model",
+      "fieldtype": "Link",
+      "options": "Item"
+    },
+    {
+      "fieldname": "serial_no",
+      "label": "Serial No",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "purchase_date",
+      "label": "Purchase Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "warranty_expiry",
+      "label": "Warranty Expiry",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "device_notes",
+      "label": "Device Notes",
+      "fieldtype": "Small Text"
+    }
+  ]
+}

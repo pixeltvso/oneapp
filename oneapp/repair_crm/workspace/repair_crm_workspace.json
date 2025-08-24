@@ -1,0 +1,56 @@
+{
+  "doctype": "Workspace",
+  "category": "Modules",
+  "module": "Repair CRM",
+  "label": "Repair CRM",
+  "public": 1,
+  "hide_custom": 0,
+  "content": "",
+  "shortcut_items": [
+    {
+      "type": "DocType",
+      "label": "Service Request",
+      "link_to": "Service Request"
+    },
+    {
+      "type": "DocType",
+      "label": "Estimate",
+      "link_to": "Estimate"
+    },
+    {
+      "type": "DocType",
+      "label": "Repair Job",
+      "link_to": "Repair Job"
+    },
+    {
+      "type": "DocType",
+      "label": "Pickup and Delivery",
+      "link_to": "Pickup and Delivery"
+    },
+    {
+      "type": "DocType",
+      "label": "Technician Assignment",
+      "link_to": "Technician Assignment"
+    },
+    {
+      "type": "DocType",
+      "label": "SLA Policy",
+      "link_to": "SLA Policy"
+    },
+    {
+      "type": "DocType",
+      "label": "Reason Codes",
+      "link_to": "Reason Codes"
+    },
+    {
+      "type": "Dashboard Chart",
+      "label": "OneApp - Active Service Requests",
+      "link_to": "OneApp - Active Service Requests"
+    },
+    {
+      "type": "Dashboard Chart",
+      "label": "OneApp - Pending Approvals",
+      "link_to": "OneApp - Pending Approvals"
+    }
+  ]
+}

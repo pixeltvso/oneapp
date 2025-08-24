@@ -1,0 +1,140 @@
+{
+  "doctype": "DocType",
+  "name": "Service Request",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 0,
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "service_request_id",
+      "label": "Service Request ID",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "case_id",
+      "label": "Case ID",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "customer_phone",
+      "label": "Customer Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "address",
+      "label": "Address",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "brand",
+      "label": "Brand",
+      "fieldtype": "Link",
+      "options": "Brand"
+    },
+    {
+      "fieldname": "model",
+      "label": "Model",
+      "fieldtype": "Link",
+      "options": "Item"
+    },
+    {
+      "fieldname": "serial_no",
+      "label": "Serial No",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "warranty_type",
+      "label": "Warranty Type",
+      "fieldtype": "Select",
+      "options": "In Warranty\nOut of Warranty\nExtended Warranty"
+    },
+    {
+      "fieldname": "issue_description",
+      "label": "Issue Description",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Visit Done\nPicked\nEstimation Shared\nApproved\nRe-estimate\nRepair Completed\nDelivered\nCancelled\nBER\nWithout Repair Returned",
+      "reqd": 1,
+      "default": "Picked"
+    },
+    {
+      "fieldname": "estimation_amount",
+      "label": "Estimation Amount",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "reason_code",
+      "label": "Reason Code",
+      "fieldtype": "Link",
+      "options": "Reason Codes"
+    },
+    {
+      "fieldname": "sla_policy",
+      "label": "SLA Policy",
+      "fieldtype": "Link",
+      "options": "SLA Policy"
+    },
+    {
+      "fieldname": "assigned_technician",
+      "label": "Assigned Technician",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "status_history",
+      "label": "Status History",
+      "fieldtype": "Table",
+      "options": "Service Request Status"
+    },
+    {
+      "fieldname": "visit_done_on",
+      "label": "Visit Done On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    },
+    {
+      "fieldname": "picked_on",
+      "label": "Picked On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    },
+    {
+      "fieldname": "estimation_shared_on",
+      "label": "Estimation Shared On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    },
+    {
+      "fieldname": "approved_on",
+      "label": "Approved On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    },
+    {
+      "fieldname": "repair_completed_on",
+      "label": "Repair Completed On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    },
+    {
+      "fieldname": "delivered_on",
+      "label": "Delivered On",
+      "fieldtype": "Datetime",
+      "hidden": 1
+    }
+  ]
+}

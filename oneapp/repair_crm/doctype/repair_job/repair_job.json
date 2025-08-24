@@ -1,0 +1,44 @@
+{
+  "doctype": "DocType",
+  "name": "Repair Job",
+  "module": "Repair CRM",
+  "custom": 0,
+  "istable": 0,
+  "track_changes": 1,
+  "is_submittable": 0,
+  "fields": [
+    {
+      "fieldname": "service_request",
+      "label": "Service Request",
+      "fieldtype": "Link",
+      "options": "Service Request",
+      "reqd": 1
+    },
+    {
+      "fieldname": "work_started_on",
+      "label": "Work Started On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "work_completed_on",
+      "label": "Work Completed On",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "repair_outcome",
+      "label": "Repair Outcome",
+      "fieldtype": "Select",
+      "options": "Fixed\nBER\nReturned Without Repair"
+    },
+    {
+      "fieldname": "qc_passed",
+      "label": "QC Passed",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "repair_notes",
+      "label": "Repair Notes",
+      "fieldtype": "Small Text"
+    }
+  ]
+}
